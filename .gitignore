@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# environment variables
+.env
+.env.*
+!.env.example
+
+# build output
+dist/
+build/
+
+# database
+*.db
+*.sqlite
+*.sqlite3
+
+# logs and system files
+*.log
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
